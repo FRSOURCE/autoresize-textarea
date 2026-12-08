@@ -45,10 +45,10 @@
     "@frsource/eslint-config": "1.86.7",
     "@frsource/prettier-config": "1.48.4",
     "@frsource/semantic-release-config": "1.117.13",
-    "eslint": "10.13.0",
-    "globals": "17.13.0",
+    "eslint": "10.16.0",
+    "globals": "17.15.0",
     "microbundle": "0.15.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.2",
     "rimraf": "6.1.4",
     "semantic-release": "25.0.9",
     "typescript": "6.0.3"
@@ -56,7 +56,7 @@
   "publishConfig": {
     "access": "public"
   },
-  "packageManager": "pnpm@12.14.0",
+  "packageManager": "pnpm@12.28.0",
   "files": [
     "dist",
     "package.json"
