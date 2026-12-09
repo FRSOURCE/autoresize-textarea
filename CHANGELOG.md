@@ -1,3 +1,5 @@
+## [2.0.244](https://github.com/FRSOURCE/autoresize-textarea/compare/v2.0.243...v2.0.244) (2026-12-09)
+
 ## [2.0.243](https://github.com/FRSOURCE/autoresize-textarea/compare/v2.0.242...v2.0.243) (2026-11-27)
 
 
